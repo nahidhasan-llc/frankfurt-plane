@@ -49,7 +49,7 @@ def render_view(pcd, centroid, front, up, zoom, W, H):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("input_ply")
-    parser.add_argument("output_image", nargs="?", default="front_view.png")
+    parser.add_argument("output_image", nargs="?", default="front_view_normal.png")
     parser.add_argument("--yaw", type=float, default=15.0,
                         help="Yaw angle in degrees to rotate camera around Z axis (default=15)")
     args = parser.parse_args()
@@ -129,3 +129,8 @@ if __name__ == "__main__":
         print(f"\nERROR: {e}")
         traceback.print_exc()
         sys.exit(1)
+
+        
+
+
+# python step1_render_front.py pat1day0C.ply front_view.png --yaw 15
